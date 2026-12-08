@@ -12,6 +12,8 @@ Live basis (OKX, 01:30 WIB 9 Dec 2026): SOL **$60.67**, 24h range **$58.59–$61
 
 The daily lows have been staircasing higher — **53.02 → 56.49 → 58.94** — which points to the next low landing just under support instead of retesting $56.49. One price, one reason: the dip stops at $58.30.
 
+This call is wrong if SOL breaks below the $58.59 24-hour low and holds under it — that would mean sellers have stopped defending support and the stair-step pattern has failed. It is also wrong if the next daily low prints below $56.49, i.e. the retest this call explicitly rules out.
+
 ## Program
 
 `main.py` prints exactly the prediction line above and nothing else — no network calls, no file writes.
