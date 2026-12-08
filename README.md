@@ -1,34 +1,17 @@
-# SOL $58.30 — wick just under the $58.59 24h low: OKX $59.77 at 00:40 WIB 9 Dec, sellers defend $60, daily lows staircasing up 53.02 → 56.49 → 58.94, so the next low prints just under support, not a $56.49 retest.
+# SOL $58.30 — wick just under $58.59 24h low: $60.67 01:30 WIB, sellers defend $60, lows 53.02→56.49→58.94 rising, so next low prints just under support, not a $56.49 retest.
 
 [![Prediction: Solana's Lowest Price in the Next 24 Hours](https://make.fun/badge/u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b.svg)](https://make.fun/bounty/u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b?utm_source=github&utm_medium=readme&utm_campaign=u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b)
 [![Rank](https://make.fun/badge/u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b/fiqirealme52-max/SolanaLowestPrice/rank.svg)](https://make.fun/bounty/u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b?utm_source=github&utm_medium=readme&utm_campaign=u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b)
 [![Reward](https://make.fun/badge/u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b/fiqirealme52-max/SolanaLowestPrice/reward.svg)](https://make.fun/bounty/u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b?utm_source=github&utm_medium=readme&utm_campaign=u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b)
 
-## The call
+## Rationale
 
-**Predicted lowest SOL price in the next 24 hours: $58.30.**
+Call: SOL bottoms at **$58.30** in the next 24 hours — a wick that prints just under the current 24-hour low of **$58.59**, not a deep flush.
 
-The low prints just under the current 24h low — a wick below support, not a
-retest of the $56.49 low from 6 Dec.
+Live basis (OKX, 01:30 WIB 9 Dec 2026): SOL **$60.67**, 24h range **$58.59–$61.06**. Price had already bounced back above $60 from $59.77 at 00:40 WIB, so sellers are defending the $60 level rather than pressing for a breakdown.
 
-## Live data behind the call
+The daily lows have been staircasing higher — **53.02 → 56.49 → 58.94** — which points to the next low landing just under support instead of retesting $56.49. One price, one reason: the dip stops at $58.30.
 
-Read 9 Dec 2026, 00:40 WIB, source **OKX**:
+## Program
 
-- SOL spot: **$59.77**
-- 24h low: **$58.59** — 24h high: **$61.08**
-- Sellers are defending **$60**; spot sits just under it.
-- Daily lows are staircasing up: **$53.02 (5 Dec) → $56.49 (6 Dec) → $58.94 (7 Dec)**.
-
-With the daily-low staircase rising and $60 defended from above, the next
-low should print just under the $58.59 24h low — $58.30 — rather than
-falling back to the $56.49 retest.
-
-## Run
-
-```sh
-python3 main.py
-```
-
-Prints exactly one line to stdout and exits 0. No network calls, no file
-writes at runtime.
+`main.py` prints exactly the prediction line above and nothing else — no network calls, no file writes.
